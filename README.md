@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- BANNER ANIMADO SUPERIOR -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:7c3aed&height=220§ion=header&text=SCARLL%20MEDIA&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Centro%20Multimedia%20Nativo%20de%20Nueva%20Generaci%C3%B3n%20para%20Windows&descAlignY=60&descSize=18" width="100%" alt="Scarll Media Banner"/>
+  <img src="https://i.pinimg.com/1200x/c1/1c/fe/c11cfeda5da203e1ac5038dc08c8e617.jpg"/>
 
   <!-- TEXTO ANIMADO (TYPING SVG) -->
   <a href="https://github.com/Salvadiux">
